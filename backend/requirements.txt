@@ -1,0 +1,13 @@
+python.exe -m pip install --upgrade pip
+tensorflow
+flask
+flask-cors
+pillow
+numpy
+gunicorn
+h5py
+pandas
+matplotlib
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-Bcrypt
